@@ -4,9 +4,9 @@
 
 ## Coverage and handling
 
-- **Search:** Outlook mailbox search for `Andy Bounds`, reviewed on 3 November 2026; 101 matching messages.
-- **In-scope newsletters:** 97 messages dated 2024-09-03 to 2026-10-27. Bodies were consulted to identify and distinguish the methods; topics below are a navigation aid, not a reproduction of the content.
-- **Excluded from source evidence:** 4 search matches that were not Andy's newsletter issues (three forwarded/blank messages and one unrelated extract). These are not treated as advice.
+- **Search:** Initial Outlook search on 3 November 2026 found 101 matches. On 3 December 2026, the dedicated Andrew Bounds folder was enumerated in full: 102 distinct messages; all 97 previously indexed date/subject pairs matched, plus five new issues. Bodies were returned for all messages; the five new issues and selected older commercial topics were read in detail against the existing index.
+- **In-scope newsletters:** 102 messages dated 2024-09-03 to 2026-12-01. Bodies were consulted to identify and distinguish the methods; topics below are a navigation aid, not a reproduction of the content.
+- **Excluded from source evidence:** 4 matches from the original broad search that were not Andy's newsletter issues (three forwarded/blank messages and one unrelated extract). These are not treated as advice.
 - **Holiday issues:** Four Christmas quiz/answer newsletters are indexed for completeness but are not used as guidance.
 - **Copyright / confidentiality:** Do not copy full newsletter texts, hidden email IDs, personal signatures, tracking links or mailbox data into this public repository. The agent carries summaries and original examples only.
 - **Find a primary source:** In the connected, authorised Outlook mailbox, search the exact subject and date shown below. The mailbox copy, rather than this index, is the primary record.
@@ -38,12 +38,26 @@
 | **Referrals / relationships** | 2025-04-22, "Find the people who’ll help you most…"; 2025-09-09, "How to ask for (and get) personal introductions"; 2026-10-13, "Find the people with LOVE and POWER" | Mutually useful connections, respectful advice-led introduction requests |
 | **Difficult conversations** | 2024-09-17, "Remove people’s reasons for saying ‘NO’ to us"; 2024-12-10, "Dentist or toothbrush?"; 2026-02-24, "To get a ‘yes’, first get a ‘no’" | Surface real reservations, prepare and practise honest responses, agree actions |
 
+| **Commercial creativity** | 2026-11-03, "Be 50% more creative. In under one minute." | Generate at least three viable alternatives before selecting an approach; the title is not a measured performance claim |
+| **Action-first efficiency** | 2026-11-10, "Five easy ways to save time (do you do them all?)" | Define the desired action first, minimise content and meeting cost, choose channel, triage inbox and stop pitching after agreement |
+| **Unambiguous first step** | 2026-11-17, "Clarity = Good. Ambiguity = disaster." | Specify the first concrete action rather than a vague ambition |
+| **Beautiful early** | 2026-11-24, "Be Beautiful. Early." | Front-load the strongest relevant result or benefit; use the rest to substantiate it |
+| **BEST / NEXT / HELP** | 2026-12-01, "High-impact 121s" | Independently prepare success, priority and support needs; align and agree mutual start/stop/continue actions |
+| **Stalled conversations** | 2024-09-10, "Stop being GHOSTED!"; 2026-06-09, "Stop getting GHOSTED" | Mutually agree the next meeting, recap commitments and offer real new value; the agent adds consent and contact limits |
+| **Commercial peer posture** | 2025-11-25, "Be their equal, not their servant" | Be useful as equals, share responsibilities and explore options |
+| **Business development routine** | 2025-10-07, "How to simplify the complex" | Improve both method and frequency of business development; test suitability rather than promise success |
+
 ## Full newsletter inventory
 
 **Classification note:** The rightmost label is a rough navigation category inferred from the subject line. The agent's source-grounded method definitions above come from reviewing the email bodies. Newsletter titles and dates are provided only to support source retrieval; they do not imply endorsement.
 
 | Received (UTC) | Subject | Navigation category |
 |---|---|---|
+| 2026-12-01 | Tuesday Tip: High-impact 121s | Coaching and alignment |
+| 2026-11-24 | Tuesday Tip: Be Beautiful. Early. | Communication fundamentals |
+| 2026-11-17 | Tuesday Tip: Clarity = Good. Ambiguity = disaster. | Meetings and follow-through |
+| 2026-11-10 | Tuesday Tip: Five easy ways to save time (do you do them all?) | Communication fundamentals |
+| 2026-11-03 | Tuesday Tip: Be 50% more creative. In under one minute. | Influence and commitment |
 | 2026-10-27 | Tuesday Tip: Influence others by improving their FUTURE | AFTERs and value |
 | 2026-10-20 | Tuesday Tip: How to be super-attractive (communicators) | Other / illustrative |
 | 2026-10-13 | Tuesday Tip: Find the people with LOVE and POWER | Audience and relationships |
